@@ -426,7 +426,7 @@ import {'{count}'} from './stores.js';</pre>
     margin-top: 1rem;
   }
 </style> -->
-
+<!-- 
 <script>
   let items = [
     { id: 1, name: 'Apple', price: 1.5 },
@@ -460,7 +460,6 @@ import {'{count}'} from './stores.js';</pre>
 <main>
   <h1>Each Blocks (Loops)</h1>
   
-  <!-- Basic each block with key (id) for performance -->
   <div class="items">
     {#each items as item (item.id)}
       <div class="item">
@@ -471,7 +470,6 @@ import {'{count}'} from './stores.js';</pre>
     {/each}
   </div>
   
-  <!-- Each with index -->
   <h3>With Index:</h3>
   <ul>
     {#each items as item, i (item.id)}
@@ -479,7 +477,6 @@ import {'{count}'} from './stores.js';</pre>
     {/each}
   </ul>
   
-  <!-- Else block for empty arrays -->
   {#if items.length === 0}
     <p class="empty">No items in the list!</p>
   {/if}
@@ -490,7 +487,6 @@ import {'{count}'} from './stores.js';</pre>
   
   <hr>
   
-  <!-- Add new item form -->
   <div class="add-form">
     <h3>Add Item</h3>
     <input 
@@ -512,7 +508,7 @@ import {'{count}'} from './stores.js';</pre>
   main {
     padding: 2rem;
     max-width: 600px;
-    margin: 0 auto;
+    margin: 0 auto; -->
     font-family: sans-serif;
   }
   
